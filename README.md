@@ -1,0 +1,1 @@
+Axis Superstore is a renowned retail store in Canada that has completed four years of its operations. The following data set contains information about all the products that it has sold across the Consumer, Corporate and Home Office segments. Analyse the data set using Excel and answer the questions that follow.
